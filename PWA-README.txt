@@ -1,0 +1,1 @@
+ZIPの中身をGitHub Pages公開フォルダに配置。Settings > Pagesで公開。HTTPSの公開URLをChromeで開き、ホーム画面に追加。更新時は再変換して上書き。不要になった旧素材は手動削除。
